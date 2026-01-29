@@ -1,16 +1,28 @@
-# newiteam
+# newiteam — Flutter Mobile Application
 
-A new Flutter project.
+Cross-platform mobile app built with Flutter for the iTeam/ITNation ecosystem, featuring secure API integration and responsive UI.
 
-## Getting Started
+## ✨ Features
+- JWT token-based authentication flow
+- Secure API calls to .NET Core backend
+- Multi-role UI rendering (Admin/User)
+- Responsive design for iOS & Android
+- Real-time data synchronization
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+- **Framework:** Flutter (Dart)
+- **State Management:** [Provider/Bloc/Riverpod — specify yours]
+- **Backend:** ASP.NET Core Web API (JWT Auth)
+- **Platforms:** Android, iOS
 
-A few resources to get you started if this is your first Flutter project:
+## 📦 Setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+# Clone repo
+git clone https://github.com/aboodzatar/iTeam-Flutter.git
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Install dependencies
+flutter pub get
+
+# Run on emulator/device
+flutter run
