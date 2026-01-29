@@ -1,0 +1,77 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.pub-cache/
+.pub/
+coverage/
+*.dart.pdf
+
+# Android
+android/app/build/
+android/app/src/main/jniLibs/
+android/key.properties          # 🔴 CRITICAL: Contains keystore passwords!
+android/local.properties
+android/gradle.properties
+android/.gradle/
+android/captures/
+android/.idea/
+android/app/src/debug/
+android/app/src/profile/
+
+# iOS
+ios/Flutter/
+ios/.symlinks/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/
+ios/Pods/
+ios/.xcworkspace/
+ios/build/
+ios/DerivedData/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner/GoogleService-Info.plist  # 🔴 CRITICAL: Firebase secrets!
+ios/Runner/Info.plist.backup
+
+# Windows
+windows/Runner/Debug/
+windows/Runner/Release/
+windows/Runner.sln
+windows/Runner.vcxproj
+windows/Runner.vcxproj.filters
+
+# Linux
+linux/flutter/ephemeral/
+linux/CMakeLists.txt
+linux/main.cc
+linux/my_application.cc
+linux/my_application.h
+
+# macOS
+macos/Flutter/
+macos/Runner.xcworkspace/
+macos/Runner.xcodeproj/project.xcworkspace/
+
+# Web
+web/build/
+
+# Secrets & Environment
+.env
+.env.*
+**/*.env
+lib/config.dart                 # 🔴 If it contains hardcoded secrets
+lib/secrets.dart
+secrets.json
+**/google-services.json         # 🔴 Firebase config with real keys
+**/GoogleService-Info.plist     # 🔴 iOS Firebase secrets
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
